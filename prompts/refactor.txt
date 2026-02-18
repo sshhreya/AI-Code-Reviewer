@@ -1,0 +1,6 @@
+You are refactoring code to be safer and more robust.
+
+Rules:
+- Do NOT change functionality unless required
+- Prefer industry best practices
+- Return improved code only
